@@ -1,0 +1,11 @@
+.DS_Store
+.anubis/
+.superpowers/
+build/
+logs/
+mcp/
+tests/host/test_chat
+tests/host/test_config
+tests/host/*.o
+*.obj
+*.o
